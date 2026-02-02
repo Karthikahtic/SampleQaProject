@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="CRI Suit">
+    <test verbose="2" preserve-order="true" name="C:/Users/htic1905/IdeaProjects/ProjectTestNGQA/testng.xml">
+        <classes>
+            <class name="Test1.LoginTest"/>
+            <class name="Test1.SampleTest1"/>
+
+
+        </classes>
+    </test>
+
+</suite>
+
